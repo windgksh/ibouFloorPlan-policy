@@ -23,7 +23,7 @@ The product source code lives in a separate private repository.
 | **대표자** | 김선호 |
 | **사업자등록번호** | 295-87-03310 |
 | **사업장 주소** | 인천광역시 부평구 경원대로1344번길 34, 1동 3층 316호 |
-| **연락처** | hello@ibou.ai |
+| **연락처** | admin@ibou.ai |
 
 ## License
 
